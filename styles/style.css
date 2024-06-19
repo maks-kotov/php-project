@@ -1,0 +1,12 @@
+.modal {
+    display: block;
+}
+.modal-header {
+    justify-content: center;
+}
+.modal-body {
+    display: flex;
+    align-items: center;
+    flex-flow: column wrap;
+
+}
