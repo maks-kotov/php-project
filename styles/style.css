@@ -1,12 +1,40 @@
-.modal {
-    display: block;
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, .5);
 }
-.modal-header {
+.modal-window {
+    width: 350px;
+    height: 170px;
+    background-color: #fff;
+    margin: 100px auto;
+    display: flex;
     justify-content: center;
+    align-items: center;
+    position: relative;
 }
 .modal-body {
-    display: flex;
-    align-items: center;
-    flex-flow: column wrap;
-
+    text-align: center;
+}
+.modal-bodyBlock:not(:last-child)  {
+    margin-bottom: 10px;
+}
+.modal-bodyLabel {
+    font-size: 20px;
+}
+.modal-bodyLabel1 {
+    margin-right: 10px;
+}
+.modal-bodyInput {
+    height: 20px;
+}
+.modal-button {
+    position: absolute;
+    bottom: 10px;
+    right: 15px;
+    padding: 4px;
 }
