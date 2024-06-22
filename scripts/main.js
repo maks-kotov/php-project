@@ -1,2 +1,5 @@
-let $ = {}
-console.log($);
+const modal = $.modal()
+
+window.addEventListener('load', function() {
+    modal.open()
+})
