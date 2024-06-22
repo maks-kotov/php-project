@@ -98,25 +98,48 @@ input:focus,textarea:focus{
     opacity: .8;
 }
 .modal-bodyButtonBlock {
+    display: flex;
+    justify-content: center;
     text-align: center;
-    
 }
 .modal-bodyButtonBlock:not(:last-child) {
     margin-bottom: 25px;
 }
 .modal-bodyButton {
+     padding: 8px 60px; 
+     border: 1px solid rebeccapurple; 
+     border-radius: 100px; 
+     font-size: 20px; 
+     font-weight: 700;
+     color: rebeccapurple;
+     text-decoration: none;
+}
+.hvr-shutter-in-vertical {
     background-color: rebeccapurple;
-    padding: 8px 60px;
-    border: none;
-    border-radius: 100px;
-    font-size: 20px;
-    font-weight: 700;
-    color: #fff;
-    text-decoration: none;
+    border-radius: 100px; 
+}
+.hvr-shutter-in-vertical::before {
+    border-radius: 100px; 
 }
 .modal-bodyForgotPasswordLink {
     font-size: 16px;
     font-weight: 700;
     text-decoration: none;
     color: #000;
+}
+
+@media(max-width: 615px) {
+    .modal-bodyButton {
+        padding: 8px 0;
+        width: 100%;
+    }
+    .modal-headerBlock {
+        margin: 0 !important;
+    }
+    .modal-header {
+        flex-flow: column wrap;
+        align-items: center;
+        gap: 30px;
+        margin-bottom: 30px;
+    }
 }

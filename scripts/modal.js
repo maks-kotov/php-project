@@ -38,7 +38,13 @@ function createModal() {
 
                         
                             <div class="modal-bodyButtonBlock">
-                                <a href="#" class="modal-bodyButton">LOGIN</a>        
+                                <a href="#" class=
+                                                "
+                                                button  
+                                                modal-bodyButton
+                                                hvr-shutter-in-vertical
+                                                "
+                                >LOGIN</a>        
                             </div>
 
                             <div class="modal-bodyButtonBlock">
