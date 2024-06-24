@@ -27,12 +27,14 @@
                 <div class="modal-header">
                     <div class="modal-headerBlock">
                         <a href="#"
-                            class="modal-headerLink active">SIGN
+                            class="modal-headerLink active"
+                            id="signInLink">SIGN
                             IN</a>
                     </div>
                     <div class="modal-headerBlock">
                         <a href="#"
-                            class="modal-headerLink">SIGN
+                            class="modal-headerLink"
+                            id="signUpLink">SIGN
                             UP</a>
                     </div>
                 </div>
@@ -45,14 +47,16 @@
 
                             <input type="text"
                                 class="modal-bodyInput"
-                                placeholder="Username">
+                                placeholder="Username"
+                                id="username">
                         </div>
 
                         <div class="modal-bodyBlock">
 
-                            <input type="text"
+                            <input type="password"
                                 class="modal-bodyInput"
-                                placeholder="Password">
+                                placeholder="Password"
+                                id="password">
 
                             <div
                                 class="modal-bodyCheckboxBlock">
@@ -68,10 +72,12 @@
                         <div class="modal-bodyButtonBlock">
                             <a href="#"
                                 class="
-                                                    button  
-                                                    modal-bodyButton
-                                                    hvr-shutter-in-vertical
-                                                    ">LOGIN</a>
+                                button  
+                                modal-bodyButton
+                                hvr-shutter-in-vertical
+                                "
+                                id="loginBtn">LOGIN
+                            </a>
                         </div>
 
                         <div class="modal-bodyButtonBlock">
@@ -88,8 +94,6 @@
 
     </div>
 
-    <script src="../scripts/base.js"></script>
-    <script src="../scripts/modal.js"></script>
     <script src="../scripts/main.js"></script>
 </body>
 
