@@ -24,9 +24,45 @@ signUpLink.addEventListener('click', addClassActive) // удаление и до
 const username = document.querySelector('#username') // инпут username
 const password = document.querySelector('#password') // инпут password
 const loginBtn = document.querySelector('#loginBtn') // кнопка login
+const preloader = document.querySelector('#preloader') // preloader
+const percents = document.querySelector('#percents') // проценты на preloader
 
 loginBtn.addEventListener('click', function() {
-    if(username.value === 'maks' && password.value == '12345') {
-        console.log('cool');
+    //если активна кнопка 'SIGN IN', корректны значения username и password, то код сработает
+    if(
+    signInLink.classList.contains('active') && 
+    username.value === 'maks' && 
+    password.value == '12345') {
+        
+        myModal.classList.remove('open') // если пароль и логин есть в базе данных, закрываем окно и приступаем к тесту
+        myModal.classList.add('hide')
+
+
+        preloader.classList.remove('preloader-hide') // началась загрузка
+        let perc = 0 
+
+        // этот код срабатывает 100 раз сразу после закрытия modal
+        let load = setInterval(() => { 
+            percents.textContent = perc // каждые 20мс значение % увеличивается на 1
+            perc++ 
+            if(perc >= 100) { // при достижении 100 - останавливается 
+                clearInterval(load) 
+            }
+        }, 20);
+        
+        setTimeout(() => { // этот код срабатывает через 2 секунды после закрытия modal
+            
+
+        preloader.classList.add('preloader-hide') // загрузка завершилась
+        }, 2000);
+        
+        
+        
+        
+        
+        
+        
     }
 })
+
+
