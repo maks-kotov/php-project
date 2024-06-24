@@ -12,6 +12,11 @@ input:focus,textarea:focus{
     text-underline-offset: 7px !important;
 }
 
+/*=====================================================================================
+====================отвечает за видимость и неведимость модального окна================
+=======================================================================================
+ */
+
 .modal.open .modal-overlay, /* если элемент div.modal имеет класс .open, то:*/
 .modal.open .modal-window {
     opacity: 1;
@@ -20,9 +25,11 @@ input:focus,textarea:focus{
 
 .modal.hide .modal-overlay, 
 .modal.hide .modal-window {
-    opacity: 1;
-    z-index: 1000;
+    opacity: 0;
+    z-index: 0;
 }
+
+
 
 .modal.open .modal-window {
     transform: translateY(100px);
@@ -40,12 +47,17 @@ input:focus,textarea:focus{
 .modal.hide .modal-overlay {
     background-color: rgba(0, 0, 0, 0);
 }
-
+/*=====================================================================================
+====================отвечает за видимость и неведимость модального окна================
+=======================================================================================
+ */
 
 .modal-overlay, .modal-window {
     opacity: 0;
     z-index: -1;
 }
+
+
 .modal-overlay {
     position: fixed;
     top: 0;
@@ -114,7 +126,7 @@ input:focus,textarea:focus{
      color: rebeccapurple;
      text-decoration: none;
 }
-.hvr-shutter-in-vertical {
+.hvr-shutter-in-vertical { /*hover.css */
     background-color: rebeccapurple;
     border-radius: 100px; 
 }
