@@ -1,3 +1,4 @@
+//MODAL START (конец на 65 строке)
 const myModal = document.querySelector('#myModal')
 
 window.addEventListener('load', function() { // загрузка модального окна при запуске страницы
@@ -26,7 +27,7 @@ const password = document.querySelector('#password') // инпут password
 const loginBtn = document.querySelector('#loginBtn') // кнопка login
 const preloader = document.querySelector('#preloader') // preloader
 const percents = document.querySelector('#percents') // проценты на preloader
-
+//при клике на кнопку закрывается modal, происходит загрузка и разворачивается контент
 loginBtn.addEventListener('click', function() {
     //если активна кнопка 'SIGN IN', корректны значения username и password, то код сработает
     if(
@@ -53,16 +54,16 @@ loginBtn.addEventListener('click', function() {
         setTimeout(() => { // этот код срабатывает через 2 секунды после закрытия modal
             
 
-        preloader.classList.add('preloader-hide') // загрузка завершилась
+        // preloader.classList.add('preloader-hide') // загрузка завершилась
+        window.open('./test.html', '_parent')
         }, 2000);
-        
-        
-        
-        
-        
         
         
     }
 })
 
+
+// MODAL END
+
+// АНИМАЦИИ И МУЗОН
 
