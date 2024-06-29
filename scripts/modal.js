@@ -56,27 +56,10 @@ loginBtn.addEventListener('click', function() {
         preloader.classList.add('preloader-hide')
         }, 2000);
 
-
-        function makeDiv(textContent) {
-            let div = document.createElement('div')
-            div.textContent = textContent
-            div.style.position = 'absolute'
-            div.style.top = '50%'
-            div.style.left = '50%'
-            div.style.transform = 'translate(-50%, -50%)'
-            div.style.fontSize = '20px'
-            div.id = 'keepLoginPassword'
-            document.body.appendChild(div)
-        }
-        
-        setTimeout(() => { // этот код срабатывает через 3 секунды после закрытия modal
-            makeDiv('логин и пароль внесены в базу данных')
-        }, 3000);
-
         setTimeout(() => { // этот код срабатывает через 5 секунд после закрытия modal
             
         window.open('./test.html', '_parent')
-        }, 4000);
+        }, 3000);
     }
 })
 
