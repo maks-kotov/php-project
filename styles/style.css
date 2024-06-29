@@ -135,6 +135,9 @@ input:focus,textarea:focus{
     background-color: rebeccapurple;
     border-radius: 100px; 
 }
+.hvr-shutter-in-vertical:active {
+    background-color: #fff;
+}
 .hvr-shutter-in-vertical::before {
     border-radius: 100px; 
     background-color: #fff;
