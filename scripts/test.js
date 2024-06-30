@@ -23,6 +23,7 @@ setTimeout(() => {
 
 setTimeout(() => {
     document.querySelector('#container').classList.remove('hide')
+    document.querySelector('#container').classList.add('show')
 }, 7500);
 
 

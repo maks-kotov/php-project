@@ -59,7 +59,7 @@ loginBtn.addEventListener('click', function() {
         setTimeout(() => { // этот код срабатывает через 5 секунд после закрытия modal
             
         window.open('./test.html', '_parent')
-        }, 3000);
+        }, 2000);
     }
 })
 
