@@ -6,6 +6,8 @@ const button2 = document.querySelector('#button2')
 const button3 = document.querySelector('#button3')
 const hello = document.querySelector('#hello')
 const fullSpan = document.querySelector('#numOfQuestionSpanFull')
+const author = document.querySelector('#author')
+
 hello.style.opacity = '1'
 
 setTimeout(() => {
@@ -19,11 +21,13 @@ setTimeout(() => {
 
 setTimeout(() => {
     hello.style.opacity = '0'
+    hello.style.display = 'none'
     document.querySelector('#container').classList.remove('hide')
 }, 5500);
 
 setTimeout(() => {
     document.querySelector('#container').classList.add('show')
+    document.querySelector('.test__question').style.marginTop = '0'
 }, 7500);
 
 
@@ -36,6 +40,7 @@ let countOfCorrectlyAnswers = 0 // тут будет кол-во правиль�
 
 
 for(let i = 0; i < buttons.length; i++) {
+    
     buttons[i].addEventListener('click', function() {
 
         this.blur() // снимает фокус при нажатии
@@ -109,6 +114,10 @@ for(let i = 0; i < buttons.length; i++) {
     if(answer.numOfQuestion === 15) {
             fullSpan.style.display = 'none'
             
+            author.classList.remove('hide')
+            author.classList.add('show')
+            author.style.left = '40%'
+
         checkCorrectlessOfAnswer(answers[0].answerValue, 'detroit')
         checkCorrectlessOfAnswer(answers[1].answerValue, 'rizza, Scally Milano, uglystephan')
         checkCorrectlessOfAnswer(answers[2].answerValue, 'жёлтый')
