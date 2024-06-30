@@ -18,12 +18,14 @@ input:focus,textarea:focus{
     text-underline-offset: 7px !important;
 }
 .hide {
+    display: none;
+}
+.container {
     opacity: 0;
-    transition: opacity 2s ease-in-out;
 }
 .show {
     opacity: 1;
-    transition: opacity 0.5s ease-in-out;
+    transition: all 2s ease-in-out;
 }
 
 /*=====================================================================================
@@ -261,6 +263,7 @@ input:focus,textarea:focus{
 .test__question {
     font-size: 50px;
     font-weight: 700;
+    transition: opacity 0.5s ease-in-out;
 }
 .test__buttons {
     display: flex;

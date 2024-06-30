@@ -19,10 +19,10 @@ setTimeout(() => {
 
 setTimeout(() => {
     hello.style.opacity = '0'
+    document.querySelector('#container').classList.remove('hide')
 }, 5500);
 
 setTimeout(() => {
-    document.querySelector('#container').classList.remove('hide')
     document.querySelector('#container').classList.add('show')
 }, 7500);
 
@@ -141,7 +141,13 @@ for(let i = 0; i < buttons.length; i++) {
 }
 
 function changeContent(titleText, button1Text, button2Text, button3Text, numOfQuestionSpanText) {
-    title.textContent = titleText
+    title.style.opacity = '0'
+    setTimeout(() => {
+        title.textContent = titleText
+        title.style.opacity = '1'
+    }, 500);
+    
+    
     button1.textContent = button1Text
     button2.textContent = button2Text
     button3.textContent = button3Text
