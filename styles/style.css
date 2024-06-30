@@ -254,6 +254,9 @@ input:focus,textarea:focus{
 .test__container {
     margin-top: 150px;
 }
+.numOfQuestion {
+    transition: opacity 0.5s ease-in-out;
+}
 .test__question-block {
     display: flex;
     justify-content: center;
@@ -279,6 +282,8 @@ input:focus,textarea:focus{
     color: rebeccapurple;
     text-decoration: none;
     text-align: center;
+    transition: opacity 0.5s ease-in-out;
+
 }
 .test__button:active {
     font-size: 17px;

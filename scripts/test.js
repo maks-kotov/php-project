@@ -5,7 +5,7 @@ const button1 = document.querySelector('#button1')
 const button2 = document.querySelector('#button2')
 const button3 = document.querySelector('#button3')
 const hello = document.querySelector('#hello')
-
+const fullSpan = document.querySelector('#numOfQuestionSpanFull')
 hello.style.opacity = '1'
 
 setTimeout(() => {
@@ -107,7 +107,7 @@ for(let i = 0; i < buttons.length; i++) {
         questionNum + 1)
     }
     if(answer.numOfQuestion === 15) {
-            document.querySelector('#numOfQuestionSpanFull').style.display = 'none'
+            fullSpan.style.display = 'none'
             
         checkCorrectlessOfAnswer(answers[0].answerValue, 'detroit')
         checkCorrectlessOfAnswer(answers[1].answerValue, 'rizza, Scally Milano, uglystephan')
@@ -146,12 +146,31 @@ function changeContent(titleText, button1Text, button2Text, button3Text, numOfQu
         title.textContent = titleText
         title.style.opacity = '1'
     }, 500);
+
+    button1.style.opacity = '0'
+    setTimeout(() => {
+        button1.textContent = button1Text
+        button1.style.opacity = '1'
+    }, 500);
+
+    button2.style.opacity = '0'
+    setTimeout(() => {
+        button2.textContent = button2Text
+        button2.style.opacity = '1'
+    }, 500);
     
     
-    button1.textContent = button1Text
-    button2.textContent = button2Text
-    button3.textContent = button3Text
-    numOfQuestionSpan.textContent = numOfQuestionSpanText
+    button3.style.opacity = '0'
+    setTimeout(() => {
+        button3.textContent = button3Text
+        button3.style.opacity = '1'
+    }, 500);
+
+    numOfQuestionSpan.style.opacity = '0'
+    setTimeout(() => {
+        numOfQuestionSpan.textContent = numOfQuestionSpanText
+        numOfQuestionSpan.style.opacity = '1'
+    }, 500);
 }
 function checkCorrectlessOfAnswer(answerValue, answer) {
     if(answerValue === answer) {
