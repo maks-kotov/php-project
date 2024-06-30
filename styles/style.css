@@ -17,7 +17,9 @@ input:focus,textarea:focus{
     text-decoration-thickness: 4px !important;
     text-underline-offset: 7px !important;
 }
-
+.hide {
+    display: none;
+}
 /*=====================================================================================
 ====================отвечает за видимость и неведимость модального окна================
 =======================================================================================
@@ -229,7 +231,15 @@ input:focus,textarea:focus{
 /* 
 ========================================================================================================================================НАЧАЛО TEST=====================================================
 ==================================================================================================== */
-
+.hello {
+    position: absolute;
+    font-size: 50px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transition: opacity 2s ease-in-out;
+    opacity: 0;
+}
 .test {
     font-size: 22px;
 }
@@ -264,15 +274,7 @@ input:focus,textarea:focus{
 .test__button:active {
     font-size: 17px;
 }
-.test__gif { /*rio*/
-    width: 240px;
-    height: 135px;
-    transform: rotate(31deg);
-    /* margin-top: 170px; */
-    position: absolute;
-    bottom: 30px;
-    left: 0;
-}
+
 .test_gif2 { /*салют */
     opacity: .1;
     position: absolute;
@@ -291,28 +293,7 @@ input:focus,textarea:focus{
     bottom: 30px;
     transform: rotate(-31deg);
 }
-.test__gif4 { /*vtornik*/
-    width: 240px;
-    height: 135px;
-    transform: rotate(-31deg);
-    position: absolute;
-    top: 30px;
-    left: 0;
-}
-.test__gif5 { /*lil pump*/
-    width: 240px;
-    height: 135px;
-    transform: rotate(31deg);
-    position: absolute;
-    top: 30px;
-    right: 0;
-}
-.audio {
-    position: absolute;
-    bottom: 0;
-    left: 30%;
-    width: 500px;
-}
+
 @media(max-width: 930px) {
     .test__buttons {
         gap: 20px;
