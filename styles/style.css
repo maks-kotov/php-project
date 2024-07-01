@@ -321,6 +321,12 @@ input:focus,textarea:focus{
     .test__buttons {
         gap: 20px;
     }
+    .hvr-shutter-in-vertical:hover, 
+    .hvr-shutter-in-vertical:focus, 
+    .hvr-shutter-in-vertical:active {
+        color: rebeccapurple;
+        background: #fff;
+    }
 }
 @media(max-width: 870px) {
     .test__buttons {
