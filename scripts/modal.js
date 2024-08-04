@@ -55,9 +55,11 @@ const loginBtn = document.querySelector('#loginBtn') // кнопка login
 const preloader = document.querySelector('#preloader') // preloader
 const percents = document.querySelector('#percents') // проценты на preloader
 
+loginBtn.addEventListener('submit', function() { // регистрация
 
-//при клике на кнопку закрывается modal, происходит загрузка и разворачивается контент
-loginBtn.addEventListener('click', function() {
+})
+
+loginBtn.addEventListener('click', function() { // авторизация
     //если активна кнопка 'SIGN IN', корректны значения username и password, то код сработает
     if(
     signInLink.classList.contains('active') && 
