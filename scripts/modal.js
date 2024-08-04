@@ -1,11 +1,16 @@
-//MODAL START (конец на 65 строке)
+//MODAL START
+
+// загрузка модального окна при запуске страницы
 const myModal = document.querySelector('#myModal')
 
-window.addEventListener('load', function() { // загрузка модального окна при запуске страницы
+window.addEventListener('load', function() { 
     myModal.classList.add('open')
 })
+// загрузка модального окна при запуске страницы END
 
-
+//=========================================================================================
+//==========================работа с SIGN UP и SIGN IN=====================================
+//=========================================================================================
 const signInLink = document.querySelector('#signInLink') // link SIGN IN
 const signUpLink = document.querySelector('#signUpLink') // link SIGN UP
 
@@ -17,16 +22,39 @@ function addClassActive() { // удаляет класс active со всех э
     this.classList.add('active')
 
 } 
+function addAdditionalInputs() {
+    const additionalInputs = document.getElementsByClassName('additionalInput')
+
+    if(signUpLink.classList.contains('active')) {
+        
+        for (const input of additionalInputs) {
+            input.classList.remove('hide');
+        }
+        
+    }
+    else {
+        for (const input of additionalInputs) {
+            input.classList.add('hide');
+        }
+    }
+}
 
 signInLink.addEventListener('click', addClassActive) // удаление и добавление класса active
 signUpLink.addEventListener('click', addClassActive) // удаление и добавление класса active
+signInLink.addEventListener('click', addAdditionalInputs) // удаление и добавление класса active
+signUpLink.addEventListener('click', addAdditionalInputs) // удаление и добавление класса active
 
+//=========================================================================================
+//==========================работа с SIGN UP и SIGN IN  END================================
+//=========================================================================================
 
 const username = document.querySelector('#username') // инпут username
 const password = document.querySelector('#password') // инпут password
 const loginBtn = document.querySelector('#loginBtn') // кнопка login
 const preloader = document.querySelector('#preloader') // preloader
 const percents = document.querySelector('#percents') // проценты на preloader
+
+
 //при клике на кнопку закрывается modal, происходит загрузка и разворачивается контент
 loginBtn.addEventListener('click', function() {
     //если активна кнопка 'SIGN IN', корректны значения username и password, то код сработает
@@ -68,5 +96,5 @@ loginBtn.addEventListener('click', function() {
 
 // MODAL END
 
-// АНИМАЦИИ И МУЗОН
+
 
