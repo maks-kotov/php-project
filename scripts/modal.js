@@ -11,10 +11,10 @@ window.addEventListener('load', function() {
 //=========================================================================================
 //==========================работа с SIGN UP и SIGN IN=====================================
 //=========================================================================================
-const signInLink = document.querySelector('#signInLink') // link SIGN IN
-const signUpLink = document.querySelector('#signUpLink') // link SIGN UP
+const signInLink = document.querySelector('#signInLink') 
+const signUpLink = document.querySelector('#signUpLink') 
 
-function addClassActive() { // удаляет класс active со всех элементов страницы и добавляет этот класс элементу в контексте которого была вызвана 
+function addClassActive() {  
     const hasActiveEls = document.querySelectorAll('.active')
     for (const el of hasActiveEls) {
         el.classList.remove('active')
@@ -22,27 +22,28 @@ function addClassActive() { // удаляет класс active со всех э
     this.classList.add('active')
 
 } 
-function addAdditionalInputs() {
+function addAdditionalElements() {
     const additionalInputs = document.getElementsByClassName('additionalInput')
-
+    const keepMe = document.getElementById('keepMe');
     if(signUpLink.classList.contains('active')) {
         
         for (const input of additionalInputs) {
             input.classList.remove('hide');
         }
-        
+        keepMe.classList.add('hide');
     }
     else {
         for (const input of additionalInputs) {
             input.classList.add('hide');
         }
+        keepMe.classList.remove('hide');
     }
 }
 
-signInLink.addEventListener('click', addClassActive) // удаление и добавление класса active
-signUpLink.addEventListener('click', addClassActive) // удаление и добавление класса active
-signInLink.addEventListener('click', addAdditionalInputs) // удаление и добавление класса active
-signUpLink.addEventListener('click', addAdditionalInputs) // удаление и добавление класса active
+signInLink.addEventListener('click', addClassActive) 
+signUpLink.addEventListener('click', addClassActive) 
+signInLink.addEventListener('click', addAdditionalElements) 
+signUpLink.addEventListener('click', addAdditionalElements) 
 
 //=========================================================================================
 //==========================работа с SIGN UP и SIGN IN  END================================

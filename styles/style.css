@@ -84,6 +84,8 @@ input:focus,textarea:focus{
 }
 .modal-window {
     width: 25%;
+    height: 62%;
+    overflow: auto;
     background-color: #fff;
     margin: 0 auto;    
     transform: translateY(-200px);
@@ -116,7 +118,7 @@ input:focus,textarea:focus{
     font-size: 16px;
 }
 .modal-bodyCheckboxBlock {
-    margin-top: 25px;
+    margin-bottom: 25px;
 }
 .modal-bodyCheckboxText {
     opacity: .8;
