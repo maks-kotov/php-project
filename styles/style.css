@@ -88,7 +88,7 @@ input:focus,textarea:focus{
     margin: 0 auto;    
     transform: translateY(-200px);
     transition: transform .2s ease-in;
-    padding: 40px ;
+    padding: 40px;
 }
 .modal-header {
     display: flex;
@@ -103,12 +103,9 @@ input:focus,textarea:focus{
     text-decoration: none;
     color: #000;
 } 
-.modal-body {
-    /* text-align: center; */
-}
-.modal-bodyBlock{
-    margin-bottom: 50px;
 
+.modal-Block{
+    margin-bottom: 50px;
 }
 
 .modal-bodyInput {
@@ -141,7 +138,7 @@ input:focus,textarea:focus{
      color: rebeccapurple;
      text-decoration: none;
 }
-.hvr-shutter-in-vertical { /*hover.css */
+.hvr-shutter-in-vertical { /*hover.cssssssssssssssssssssssssssssssssssssssssssssssssssssssss */
     background-color: rebeccapurple;
     border-radius: 100px; 
 }
