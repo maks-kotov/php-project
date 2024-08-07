@@ -193,7 +193,15 @@ input:focus,textarea:focus{
 .preloader__percents {
     font-size: 22px;
 }
-
+.green {
+    color: #2e7d32;
+}
+.weight {
+    font-weight: 700;
+}
+.size {
+    font-size: 20px;
+}
 
 
 

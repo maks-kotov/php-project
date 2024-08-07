@@ -73,7 +73,7 @@ signUpLink.addEventListener('click', function() {
 
 
 loginBtn.addEventListener('submit', function() { // регистрация
-
+    
 })
 
 loginBtn.addEventListener('click', function() { // авторизация
