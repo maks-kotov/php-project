@@ -13,6 +13,14 @@ window.addEventListener('load', function() {
 //=========================================================================================
 const signInLink = document.querySelector('#signInLink') 
 const signUpLink = document.querySelector('#signUpLink') 
+const myForm = document.querySelector('#myForm')
+const username = document.querySelector('#username') // инпут username
+const password = document.querySelector('#password') // инпут password
+const repeatPassword = document.querySelector('#repeatPassword')
+const email = document.querySelector('#email')
+const loginBtn = document.querySelector('#loginBtn') // кнопка login
+const preloader = document.querySelector('#preloader') // preloader
+const percents = document.querySelector('#percents') // проценты на preloader
 
 function addClassActive() {  
     const hasActiveEls = document.querySelectorAll('.active')
@@ -39,21 +47,30 @@ function addAdditionalElements() {
         keepMe.classList.remove('hide');
     }
 }
-
-signInLink.addEventListener('click', addClassActive) 
+function removeTextInput() {
+    username.value = ''
+    password.value = ''
+    repeatPassword.value = ''
+    email.value = ''
+}
+signInLink.addEventListener('click', addClassActive)  // при нажатии add .active
 signUpLink.addEventListener('click', addClassActive) 
-signInLink.addEventListener('click', addAdditionalElements) 
+signInLink.addEventListener('click', addAdditionalElements) // добавить inputs и keepme
 signUpLink.addEventListener('click', addAdditionalElements) 
+signInLink.addEventListener('click', removeTextInput) // очистить inputs.value 
+signUpLink.addEventListener('click', removeTextInput)
+signInLink.addEventListener('click', function() { // поменять адрес формы
+        myForm.action = '../server/login.php'; 
+}) 
+signUpLink.addEventListener('click', function() {
+    myForm.action = '../server/register.php';
+})
 
 //=========================================================================================
 //==========================работа с SIGN UP и SIGN IN  END================================
 //=========================================================================================
 
-const username = document.querySelector('#username') // инпут username
-const password = document.querySelector('#password') // инпут password
-const loginBtn = document.querySelector('#loginBtn') // кнопка login
-const preloader = document.querySelector('#preloader') // preloader
-const percents = document.querySelector('#percents') // проценты на preloader
+
 
 loginBtn.addEventListener('submit', function() { // регистрация
 
