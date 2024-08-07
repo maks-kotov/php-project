@@ -6,7 +6,31 @@ $password = $_POST['password'];
 $repeatPassword = $_POST['repeatPassword'];
 $email = $_POST['email'];
 
-echo 'имя: ' . $username . '<br>';
-echo 'пароль: ' . $password . '<br>';
-echo 'повтор пароля: ' . $repeatPassword . '<br>';
-echo 'электронная почта: ' . $email . '<br>';
+
+
+if(empty($username) || empty($password) || empty($repeatPassword) || empty($email)) {
+    echo('Заполните все поля');
+}
+else {
+    if($password != $repeatPassword) {
+        echo 'Пароли не совпадают';
+    }
+    else {
+        $sql_request = "INSERT INTO `users` (username, password, email)
+            VALUES ('$username', '$password', '$email')";
+
+        if($conn->query($sql_request) === TRUE) {
+            echo 'Успешная регистрация';
+        }
+        else {
+            echo 'Ошибка: ' . $conn->error;
+        }
+        
+    }
+}
+
+
+
+
+
+

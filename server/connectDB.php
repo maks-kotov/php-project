@@ -7,8 +7,8 @@ $DBName = 'guap30';
 
 $conn = new mysqli($domen, $my_name, $password, $DBName);
 if(!$conn) {
-    echo('error');    
+    echo 'error';    
 }
 else {
-    echo 'успех'. '<br>';
+    
 } ?>
