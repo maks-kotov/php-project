@@ -18,7 +18,7 @@ const phpText = document.querySelector('#phpText') // текст echo php
                 setTimeout(() => { // этот код срабатывает через 2 секунды после закрытия modal
                     
                 preloader.classList.add('preloader-hide')
-                }, 2000);
+                }, 3000);
         }
     
     

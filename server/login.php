@@ -34,7 +34,7 @@
             ";
     }
     function redirect() {
-        header('Refresh:3; url=../pages/test.html');
+        header('Refresh: 2.4; url=../pages/test.html');
         // exit;
     }
 
