@@ -2,6 +2,9 @@ body {
     margin: 0;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     overflow: hidden;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 ul {
     padding: 0;
@@ -260,7 +263,7 @@ input:focus,textarea:focus{
 .menu {
     display: flex;
     justify-content: space-between;
-    background: pink;
+    background: #fff;
 
 }
 .menu__logo {
@@ -278,9 +281,15 @@ input:focus,textarea:focus{
 }   
 .list__item {   
     padding: 55px 0px;
-    border: 1px solid #000;
+    border: 1px solid rebeccapurple;
     text-align: center;
     width: 100%;
+    transition: all .3s ease-in;
+    text-decoration: none;
+}
+.list__item:hover {   
+    background-color: rebeccapurple;
+    color: #fff;
 }
 .list__item:not(:first-child) {
     margin-left: -1px;
@@ -289,7 +298,7 @@ input:focus,textarea:focus{
     font-size: 22px;
 }
 .test__container {
-    margin-top: 150px;
+    margin-top: 50px;
 }
 .numOfQuestion {
     transition: opacity 0.5s ease-in-out;
@@ -325,6 +334,19 @@ input:focus,textarea:focus{
 }
 .test__button:active {
     font-size: 17px;
+}
+
+.footer {
+    background-color: grey;
+    height: 100px;
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.footer-link {
+    text-decoration: none;
+    color: rebeccapurple;
 }
 
 .test_gif2 { /*салют */

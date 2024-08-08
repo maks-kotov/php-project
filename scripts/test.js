@@ -186,3 +186,6 @@ function checkCorrectlessOfAnswer(answerValue, answer) {
         countOfCorrectlyAnswers = countOfCorrectlyAnswers + 6.6
     }
 }
+
+
+
