@@ -278,15 +278,9 @@ input:focus,textarea:focus{
 }   
 .list__item {   
     padding: 55px 0px;
-    border: 1px solid rebeccapurple;
     text-align: center;
     width: 100%;
-    transition: all .3s ease-in;
     text-decoration: none;
-}
-.list__item:hover {   
-    background-color: rebeccapurple;
-    color: #fff;
 }
 .list__item:not(:first-child) {
     margin-left: -1px;
@@ -319,15 +313,11 @@ input:focus,textarea:focus{
 }
 .test__button {
     padding: 14px 95px;
-    border: 1px solid rebeccapurple;
     border-radius: 100px;
     font-size: 20px;
     font-weight: 700;
-    color: rebeccapurple;
     text-decoration: none;
     text-align: center;
-    transition: opacity 0.5s ease-in-out;
-
 }
 .test__button:active {
     font-size: 17px;
@@ -374,17 +364,43 @@ input:focus,textarea:focus{
 }
 /* ======================================================================================================================================цвета для смены темы на сайте=====================================
 ==================================================================================================== */
+.purple-theme {
+    color: rebeccapurple;
+    border: 1px solid rebeccapurple;
+    transition: all .3s ease-in;
+}
+.purple-theme:hover {
+    background-color: rebeccapurple;
+    color: #fff;
+}
+.test__button.purple-theme {
+    background-color: rebeccapurple;
+}
 
-.green-theme {
-    color: #2e7d32;
-    border: 1px solid #2e7d32;
-    transition: all .3 ease-in;
+.blue-theme {
+    color: #16246d;
+    border: 1px solid #16246d;
+    transition: all .3s ease-in;
 }
-.green-theme:hover {
-    background-color: #2e7d32;
+.blue-theme:hover {
+    background-color: #16246d;
+    color: #fff;
 }
-.test__button.green-theme {
-    background-color: #2e7d32;
+.test__button.blue-theme {
+    background-color: #16246d;
+}
+
+.black-theme {
+    color: #000;
+    border: 1px solid #000;
+    transition: all .3s ease-in;
+}
+.black-theme:hover {
+    background-color: #000;
+    color: #fff;
+}
+.test__button.black-theme {
+    background-color: #000;
 }
 /*
 ======================================================================================================================================цвета для смены темы на сайте КОНЕЦ===============================
