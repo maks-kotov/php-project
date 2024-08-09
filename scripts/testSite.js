@@ -1,6 +1,6 @@
+// при нажатии на 'сменить тему' будет происходить:
 const changeThemeLink = document.querySelector('#changeThemeLink')
 
-// при нажатии на 'сменить тему' будет происходить:
 let currentColor = 0; 
 changeThemeLink.addEventListener('click', function() {
     const menuItems = document.getElementsByClassName('list__item') // элементы меню
@@ -34,4 +34,19 @@ changeThemeLink.addEventListener('click', function() {
 })
 // конец скрипта 'сменить тему'
 
+//включить тречок:
+const turnOnTrack = document.querySelector('#turnOnTrack')
+const sound = new Audio()
+sound.src = '../audio/долбоёб.mp3'
 
+turnOnTrack.addEventListener('click', function() {
+    if(turnOnTrack.classList.contains('pause')) {
+        sound.play()
+        turnOnTrack.textContent = 'вырубить тречок'
+    }
+    else {
+        sound.pause()
+        turnOnTrack.textContent = 'врубить тречок'
+    }
+    turnOnTrack.classList.toggle('pause')
+})
