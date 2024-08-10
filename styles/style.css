@@ -335,6 +335,9 @@ input:focus,textarea:focus{
     text-decoration: none;
     color: rebeccapurple;
 }
+.icon-forward {
+    font-size: 12px;
+}
 
 .test_gif2 { /*салют */
     opacity: .1;

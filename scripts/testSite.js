@@ -36,8 +36,18 @@ changeThemeLink.addEventListener('click', function() {
 
 //включить тречок:
 const turnOnTrack = document.querySelector('#turnOnTrack')
+const iconForward = document.querySelector('#iconForward')
 const sound = new Audio()
-sound.src = '../audio/долбоёб.mp3'
+let numOfTrack = 0;
+const arrOfTracks = [
+    '../audio/tracks/1долбоёб.mp3',
+    '../audio/tracks/2легенда.mp3',
+    '../audio/tracks/3проебался на хате.mp3',
+    '../audio/tracks/4щас-будет-разьёб.mp3',
+    '../audio/tracks/5орехто хмэль.mp3',
+
+]
+sound.src = '../audio/tracks/1долбоёб.mp3'
 
 turnOnTrack.addEventListener('click', function() {
     if(turnOnTrack.classList.contains('pause')) {
