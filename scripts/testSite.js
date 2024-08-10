@@ -77,13 +77,36 @@ const title = document.querySelector('#title')
 const buttons = document.getElementsByClassName('test__button') 
 const aboutMeBlock = document.querySelector('#aboutMeBlock')
 aboutMe.addEventListener('click', function() {
+    aboutMe.style.display = 'none' // сразу после нажатия кнопка пропадает
+    const fakeAboutMe = document.createElement('a') // неактивная кнопка на месте старой
+    fakeAboutMe.text = 'об авторе'
+    fakeAboutMe.classList.add('footer-link')
+    fakeAboutMe.style.cursor = 'default'
+    aboutMe.insertAdjacentElement('afterend', fakeAboutMe)
+    setTimeout(() => { 
+        fakeAboutMe.style.display = 'none'
+        aboutMe.style.display = 'inline' // через секунду возвращается 
+        //сделано для того, чтобы нельзя было нажать кнопку в момент движения aboutMeBlock
+    }, 1000);
     numOfQuestionSpanFull.classList.toggle('hide')
     title.classList.toggle('hide')
     for (const button of buttons) {
         button.classList.toggle('hide')
     }
-
-    aboutMeBlock.classList.toggle('hide')
+    /////////////////////////////////////////// начинается пизда
+    if(aboutMeBlock.classList.contains('hide-block')) { // если элемент скрыт
+        aboutMeBlock.classList.toggle('hide')
+    } 
+    else { // если элемент виден
+        setTimeout(() => {
+            aboutMeBlock.classList.toggle('hide')
+        }, 1000);
+        
+    }
+    
+    setTimeout(() => {
+        aboutMeBlock.classList.toggle('hide-block')
+    }, 10);    
     
 })
 // об авторе конец скрипта
