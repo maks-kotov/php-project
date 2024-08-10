@@ -1,10 +1,10 @@
 // при нажатии на 'сменить тему' будет происходить:
 const changeThemeLink = document.querySelector('#changeThemeLink')
-
 let currentColor = 0; 
+
 changeThemeLink.addEventListener('click', function() {
+    const buttons = document.getElementsByClassName('test__button') // кнопки 
     const menuItems = document.getElementsByClassName('list__item') // элементы меню
-    const buttons = document.getElementsByClassName('test__button') // кнопки
     const footerLinks = document.getElementsByClassName('footer-link') // ссылки футера
     function changeTheme(menuItems, buttons, footerLinks, classRemove, classAdd, color) {
         for (const menuItem of menuItems) {
@@ -57,7 +57,6 @@ iconForward.addEventListener('click', function() {
     sound.play()
 })
 
-
 turnOnTrack.addEventListener('click', function() {
     iconForward.classList.remove('hide')
     if(turnOnTrack.classList.contains('pause')) {
@@ -70,3 +69,21 @@ turnOnTrack.addEventListener('click', function() {
     }
     turnOnTrack.classList.toggle('pause')
 })
+// конец скрипта 'включить тркчок'
+// об авторе
+const aboutMe = document.querySelector('#aboutMe')
+const numOfQuestionSpanFull = document.querySelector('#numOfQuestionSpanFull')
+const title = document.querySelector('#title')
+const buttons = document.getElementsByClassName('test__button') 
+const aboutMeBlock = document.querySelector('#aboutMeBlock')
+aboutMe.addEventListener('click', function() {
+    numOfQuestionSpanFull.classList.toggle('hide')
+    title.classList.toggle('hide')
+    for (const button of buttons) {
+        button.classList.toggle('hide')
+    }
+
+    aboutMeBlock.classList.toggle('hide')
+    
+})
+// об авторе конец скрипта
