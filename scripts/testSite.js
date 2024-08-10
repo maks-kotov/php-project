@@ -6,6 +6,7 @@ changeThemeLink.addEventListener('click', function() {
     const buttons = document.getElementsByClassName('test__button') // кнопки 
     const menuItems = document.getElementsByClassName('list__item') // элементы меню
     const footerLinks = document.getElementsByClassName('footer-link') // ссылки футера
+    const aboutMeBackground = document.querySelector('#aboutMeBackground') //фон об авторе
     function changeTheme(menuItems, buttons, footerLinks, classRemove, classAdd, color) {
         for (const menuItem of menuItems) {
             menuItem.classList.remove(classRemove)
@@ -18,6 +19,7 @@ changeThemeLink.addEventListener('click', function() {
         for (const footerLink of footerLinks) {
             footerLink.style.color = color
         }
+        aboutMeBackground.style.backgroundColor = color
     }
     
     if(String(currentColor)[String(currentColor).length - 1] === '0') {
