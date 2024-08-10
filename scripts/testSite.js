@@ -47,16 +47,26 @@ const arrOfTracks = [
     '../audio/tracks/5орехто хмэль.mp3',
 
 ]
-sound.src = '../audio/tracks/1долбоёб.mp3'
+sound.src = arrOfTracks[numOfTrack];
+iconForward.addEventListener('click', function() {
+    numOfTrack++
+    if(numOfTrack === 5) {
+        numOfTrack = 0;
+    }
+    sound.src = arrOfTracks[numOfTrack];
+    sound.play()
+})
+
 
 turnOnTrack.addEventListener('click', function() {
+    iconForward.classList.remove('hide')
     if(turnOnTrack.classList.contains('pause')) {
         sound.play()
-        turnOnTrack.textContent = 'вырубить тречок'
+        turnOnTrack.textContent = `вырубить тречок`
     }
     else {
         sound.pause()
-        turnOnTrack.textContent = 'врубить тречок'
+        turnOnTrack.textContent = `врубить тречок`
     }
     turnOnTrack.classList.toggle('pause')
 })

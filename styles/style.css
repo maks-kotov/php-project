@@ -21,7 +21,7 @@ input:focus,textarea:focus{
     text-underline-offset: 7px !important;
 }
 .hide {
-    display: none;
+    display: none !important;
 }
 .container {
     /* opacity: 0; */
@@ -334,6 +334,7 @@ input:focus,textarea:focus{
 .footer-link {
     text-decoration: none;
     color: rebeccapurple;
+    cursor: pointer;
 }
 .icon-forward {
     font-size: 12px;
