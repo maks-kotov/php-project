@@ -277,6 +277,9 @@ input:focus,textarea:focus{
     align-items: center;
     text-decoration: none;
 }
+.logo__link:focus {
+    border: none;
+}
 .menu__logo-block {
     display: flex;
     flex-flow: column wrap;
@@ -287,6 +290,16 @@ input:focus,textarea:focus{
     height: 91px;
     margin-top: -7px;
 }
+/* анимация при наведении на .icon-gamepad */
+@keyframes rotate360 {
+    to { 
+        transform: rotate(360deg); 
+    }
+}
+.rotation {
+    animation: 1.5s rotate360 infinite linear; 
+}
+
 .menu__logo-text {
     font-weight: 700;
     color: #000;

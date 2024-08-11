@@ -21,8 +21,7 @@ changeThemeLink.addEventListener('click', function(event) {
             footerLink.style.color = color
         }
         aboutMeBackground.style.backgroundColor = color
-        console.log('asddasad');
-        
+
     }
     
     if(String(currentColor)[String(currentColor).length - 1] === '0') {
@@ -114,3 +113,13 @@ aboutMe.addEventListener('click', function(event) {
     
 })
 // об авторе конец скрипта
+// наведение на logo
+const logo_block = document.querySelector('#logo_block')
+const gamepadIcon = document.querySelector('#gamepadIcon')
+logo_block.addEventListener('mouseover', function() {
+    gamepadIcon.classList.add('rotation')
+});
+logo_block.addEventListener('mouseout', function() {
+        gamepadIcon.classList.remove('rotation')
+});
+// наведение на logo конец
