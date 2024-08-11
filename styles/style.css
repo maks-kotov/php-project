@@ -413,6 +413,10 @@ input:focus,textarea:focus{
     color: #fff;
     line-height: 1.4;
 }
+.aboutMe__img {
+    width: 500px;
+    height: 200px;
+}
 
 /* ======================================================================================================================================цвета для смены темы на сайте=====================================
 ==================================================================================================== */
@@ -457,12 +461,6 @@ input:focus,textarea:focus{
 /*
 ======================================================================================================================================цвета для смены темы на сайте КОНЕЦ===============================
 ==================================================================================================== */
-@media(max-width: 1200px) {
-    .menu {
-        flex-flow: column wrap;
-        align-items: center;
-    }
-}
 @media(max-width: 930px) {
     .test__buttons {
         gap: 20px;
@@ -470,11 +468,17 @@ input:focus,textarea:focus{
     .hvr-shutter-in-vertical:hover, 
     .hvr-shutter-in-vertical:focus, 
     .hvr-shutter-in-vertical:active {
-        color: rebeccapurple;
+        color: #000;
         background: #fff;
     }
 }
 @media(max-width: 870px) {
+    .aboutMe {
+        transform: translateY(-150px);
+    }
+    .test__container {
+        margin-top: 0px;
+    }
     .test__buttons {
         gap: 20px;
     }
@@ -484,6 +488,19 @@ input:focus,textarea:focus{
     .gif {
         width: 120px;
         height: 67px;
+    }
+    .menu {
+        flex-flow: column wrap;
+        align-items: center;
+        gap: 20px 0px;
+    } 
+    #numOfQuestionSpanFull {
+        position: absolute;
+        top: 0;
+    }
+    .aboutMe__img {
+        width: 230px;
+        height: 100px;
     }
 }
 
@@ -495,9 +512,18 @@ input:focus,textarea:focus{
     }
 }
 @media(max-width: 517px) {
+    body {
+        overflow: auto;
+    }
+    .aboutMe {
+        transform: translateY(-345px);
+    }
     .test__buttons {
         flex-flow: column wrap;
         text-align: center;
+    }
+    .menu__list {
+        flex-flow: column wrap;
     }
 }
 @media(max-width: 330px) {

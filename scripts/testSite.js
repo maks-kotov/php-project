@@ -2,7 +2,8 @@
 const changeThemeLink = document.querySelector('#changeThemeLink')
 let currentColor = 0; 
 
-changeThemeLink.addEventListener('click', function() {
+changeThemeLink.addEventListener('click', function(event) {
+    event.preventDefault()
     const buttons = document.getElementsByClassName('test__button') // кнопки 
     const menuItems = document.getElementsByClassName('list__item') // элементы меню
     const footerLinks = document.getElementsByClassName('footer-link') // ссылки футера
@@ -50,16 +51,8 @@ const arrOfTracks = [
 
 ]
 sound.src = arrOfTracks[numOfTrack];
-iconForward.addEventListener('click', function() {
-    numOfTrack++
-    if(numOfTrack === 5) {
-        numOfTrack = 0;
-    }
-    sound.src = arrOfTracks[numOfTrack];
-    sound.play()
-})
-
-turnOnTrack.addEventListener('click', function() {
+turnOnTrack.addEventListener('click', function(event) {
+    event.preventDefault()
     iconForward.classList.remove('hide')
     if(turnOnTrack.classList.contains('pause')) {
         sound.play()
@@ -71,6 +64,14 @@ turnOnTrack.addEventListener('click', function() {
     }
     turnOnTrack.classList.toggle('pause')
 })
+iconForward.addEventListener('click', function() {
+    numOfTrack++
+    if(numOfTrack === 5) {
+        numOfTrack = 0;
+    }
+    sound.src = arrOfTracks[numOfTrack];
+    sound.play()
+})
 // конец скрипта 'включить тркчок'
 // об авторе
 const aboutMe = document.querySelector('#aboutMe')
@@ -78,7 +79,8 @@ const numOfQuestionSpanFull = document.querySelector('#numOfQuestionSpanFull')
 const title = document.querySelector('#title')
 const buttons = document.getElementsByClassName('test__button') 
 const aboutMeBlock = document.querySelector('#aboutMeBlock')
-aboutMe.addEventListener('click', function() {
+aboutMe.addEventListener('click', function(event) {
+    event.preventDefault()
     aboutMe.style.display = 'none' // сразу после нажатия кнопка пропадает
     const fakeAboutMe = document.createElement('a') // неактивная кнопка на месте старой
     fakeAboutMe.text = 'об авторе'
