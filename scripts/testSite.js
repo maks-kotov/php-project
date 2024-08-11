@@ -21,6 +21,8 @@ changeThemeLink.addEventListener('click', function(event) {
             footerLink.style.color = color
         }
         aboutMeBackground.style.backgroundColor = color
+        console.log('asddasad');
+        
     }
     
     if(String(currentColor)[String(currentColor).length - 1] === '0') {
@@ -76,8 +78,6 @@ iconForward.addEventListener('click', function() {
 // об авторе
 const aboutMe = document.querySelector('#aboutMe')
 const numOfQuestionSpanFull = document.querySelector('#numOfQuestionSpanFull')
-const title = document.querySelector('#title')
-const buttons = document.getElementsByClassName('test__button') 
 const aboutMeBlock = document.querySelector('#aboutMeBlock')
 aboutMe.addEventListener('click', function(event) {
     event.preventDefault()
@@ -93,8 +93,8 @@ aboutMe.addEventListener('click', function(event) {
         //сделано для того, чтобы нельзя было нажать кнопку в момент движения aboutMeBlock
     }, 1000);
     numOfQuestionSpanFull.classList.toggle('hide')
-    title.classList.toggle('hide')
-    for (const button of buttons) {
+    title.classList.toggle('hide') //title - текст каждогоо вопроса (объявлена в test.js)
+    for (const button of buttons) { // buttons - кнопки ответов на вопросы
         button.classList.toggle('hide')
     }
     /////////////////////////////////////////// начинается пизда

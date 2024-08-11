@@ -113,10 +113,11 @@ for(let i = 0; i < buttons.length; i++) {
     }
     if(answer.numOfQuestion === 15) {
             fullSpan.style.display = 'none'
-            
-            author.classList.remove('hide')
-            author.classList.add('show')
-            author.style.left = '40%'
+
+            author.style.bottom = '-150%'
+            setTimeout(() => {
+                author.style.left = '60%'
+            }, 1000);
 
         checkCorrectlessOfAnswer(answers[0].answerValue, 'detroit')
         checkCorrectlessOfAnswer(answers[1].answerValue, 'rizza, Scally Milano, uglystephan')
@@ -133,9 +134,8 @@ for(let i = 0; i < buttons.length; i++) {
         checkCorrectlessOfAnswer(answers[12].answerValue, '2')
         checkCorrectlessOfAnswer(answers[13].answerValue, 'detroit && flint')
         checkCorrectlessOfAnswer(answers[14].answerValue, 'они все хуесосы')
-        console.log(countOfCorrectlyAnswers);
         if(+countOfCorrectlyAnswers.toFixed(0) !== 99) {
-            changeContent(`Поздравляю, вы знаете меня на ${countOfCorrectlyAnswers.toFixed(0)}%`, '', '', '', questionNum + 1)
+            changeContent(`Поздравляю, вы знаете меня на ${countOfCorrectlyAnswers.toFixed(0)}%`, '', '', '', questionNum)
         }
         else {
         changeContent(`Поздравляю, вы знаете меня на 100%`, '', '', '', questionNum + 1)
