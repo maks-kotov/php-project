@@ -86,14 +86,22 @@ aboutMe.addEventListener('click', function(event) {
     fakeAboutMe.classList.add('footer-link')
     fakeAboutMe.style.cursor = 'default'
     aboutMe.insertAdjacentElement('afterend', fakeAboutMe)
+    const buttons = document.getElementsByClassName('test__button')
+    const title = document.querySelector('#title')
     setTimeout(() => { 
         fakeAboutMe.style.display = 'none'
         aboutMe.style.display = 'inline' // через секунду возвращается 
         //сделано для того, чтобы нельзя было нажать кнопку в момент движения aboutMeBlock
     }, 1000);
-    numOfQuestionSpanFull.classList.toggle('hide')
-    title.classList.toggle('hide') //title - текст каждогоо вопроса (объявлена в test.js)
-    for (const button of buttons) { // buttons - кнопки ответов на вопросы
+    
+    if(numOfQuestionSpanFull!==null) {
+        numOfQuestionSpanFull.classList.toggle('hide')    
+    }
+    if(title!==null) {
+        title.classList.toggle('hide') //title - текст каждогоо вопроса (объявлена в test.js)
+    }
+    
+    for (const button of buttons) { 
         button.classList.toggle('hide')
     }
     /////////////////////////////////////////// начинается пизда

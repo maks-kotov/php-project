@@ -14,7 +14,9 @@
     ?>
 
     
-
+    <?php
+        require_once('../blocks/aboutMe.php')
+    ?>
     <?php
         require_once('../blocks/footer.php')
     ?>
