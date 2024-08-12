@@ -20,6 +20,8 @@
     <?php
         require_once('../blocks/footer.php')
     ?>
+    
+    <script src="https://kit.fontawesome.com/49f929a7dc.js" crossorigin="anonymous"></script>
     <script src="../scripts/testSite.js"></script>
 </body>
 </html>
