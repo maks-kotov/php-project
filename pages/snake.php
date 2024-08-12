@@ -11,11 +11,11 @@
 </head>
 <body>
     <?php
-    #    require_once('../blocks/menu.php')
+        require_once('../blocks/menu.php')
     ?>
-        <!-- <a id="buttonPlay" href="#" class="button purple-theme button__play hvr-shutter-in-vertical test__button">играть</a>    -->
+        <a id="buttonPlay" href="#" class="button purple-theme button__play hvr-shutter-in-vertical test__button">играть</a>   
     
-        
+
 
 
     <?php

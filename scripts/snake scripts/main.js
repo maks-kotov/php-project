@@ -1,11 +1,16 @@
 const buttonPlay = document.querySelector('#buttonPlay')
-const menu = document.querySelector('#menu')
-const footer = document.querySelector('#footer')
 buttonPlay.addEventListener('click', function(event) {
-    console.log('asdasa');
-    
+    const footer = document.querySelector('#footer')
+    const logoBlock = document.querySelector('#logo_block')
+    const menuList = document.querySelector('#menuList')
     event.preventDefault()
+    logoBlock.style.zIndex = '-1';
+    for (const element of menuList.children) {
+        if(element.textContent !== 'Выйти') {
+            element.style.zIndex = '-1'
+        }        
+    }
+    // logoBlock.style.zIndex = '-1'
     buttonPlay.classList.add('hide')
-    menu.classList.add('hide')
     footer.classList.add('hide')
 })
