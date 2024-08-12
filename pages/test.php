@@ -18,24 +18,9 @@
     
     <div id="container" class="container hide">
     
-        <nav class="menu">
-            <div class="menu__logo" id="logo_block">
-                <a href="#" class="logo__link">
-                    <img id="gamepadIcon" src="../icons/gamepad-svgrepo-com.svg" alt="gamepad" class="icon-gamepad">
-                    <div class="menu__logo-block">
-                        <span class="menu__logo-text">сайт максона</span>
-                        <span class="menu__logo-text2">игры для дегенератов</span>
-                    </div>
-                </a>
-            </div>
-
-            <ul class="menu__list">
-                <a href="#" class="list__item purple-theme"><li>тест</li></a>    
-                <a href="#" class="list__item purple-theme"><li >змейка</li></a>
-                <a href="#" class="list__item purple-theme"><li >динозаврик</li></a>
-                <a href="#" class="list__item purple-theme"><li >Выйти</li></a>
-            </ul>
-        </nav>
+        <?php
+            require_once('../blocks/menu.php')
+        ?>
         
         <div id="numOfQuestionSpanFull">вопрос номер <span id="numOfQuestion" class="numOfQuestion">1</span></div>
     <div class="test" id="test">
@@ -83,17 +68,10 @@
             </div>
         </div>
     
-        <footer class="footer">
-            <a href="#" id="changeThemeLink" class="footer-link">сменить тему</a>
-            <div>
-                <a href="#" id="turnOnTrack" class="footer-link pause">
-                    врубить тречок
-                </a>
-                <i id="iconForward" class="fa-solid fa-forward-fast icon-forward footer-link hide"></i>
-            </div>
-            
-            <a href="#" id="aboutMe" class="footer-link">об авторе</a>
-        </footer>
+        <?php
+            require_once('../blocks/footer.php')
+        ?>
+
     </div>
 
 

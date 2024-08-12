@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>змейка</title>
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="../styles/fontawesome.css">
+    <link rel="icon" href="../images/tree.ico">
+</head>
+<body>
+    <?php
+        require_once('../blocks/menu.php')
+    ?>
+
+    
+
+    <?php
+        require_once('../blocks/footer.php')
+    ?>
+    <script src="../scripts/testSite.js"></script>
+</body>
+</html>

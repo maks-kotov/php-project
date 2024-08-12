@@ -2,6 +2,9 @@ body {
     margin: 0;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     overflow: hidden;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 ul {
     padding: 0;
@@ -343,7 +346,7 @@ input:focus,textarea:focus{
     font-size: 50px;
     font-weight: 700;
     transition: all 0.5s ease-in-out;
-    margin-top: -220px;
+    /* margin-top: -220px; */
 }
 .test__buttons {
     display: flex;
