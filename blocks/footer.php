@@ -1,4 +1,4 @@
-<footer class="footer">
+<footer class="footer" id="footer">
             <a href="#" id="changeThemeLink" class="footer-link">сменить тему</a>
             <div>
                 <a href="#" id="turnOnTrack" class="footer-link pause">

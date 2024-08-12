@@ -1,4 +1,4 @@
-<nav class="menu">
+<nav class="menu" id="menu">
     <div class="menu__logo" id="logo_block">
         <a href="#" class="logo__link">
             <img id="gamepadIcon" src="../icons/gamepad-svgrepo-com.svg" alt="gamepad" class="icon-gamepad">
