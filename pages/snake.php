@@ -11,13 +11,9 @@
 </head>
 <body>
     <?php
-        require_once('../blocks/menu.php')
+        // require_once('../blocks/menu.php')
     ?>
-        <a id="buttonPlay" href="#" class="button purple-theme button__play hvr-shutter-in-vertical test__button">играть</a>   
-    
-
-
-
+        <!-- <a id="buttonPlay" href="#" class="button purple-theme button__play hvr-shutter-in-vertical test__button">играть</a>    -->
     <?php
     #    require_once('../blocks/aboutMe.php')
     ?>
@@ -26,7 +22,7 @@
     ?>
     
     <script src="https://kit.fontawesome.com/49f929a7dc.js" crossorigin="anonymous"></script>
-    <script src="../scripts/testSite.js"></script>
-    <script src="../scripts/snake scripts/main.js"></script>
+    <!-- <script src="../scripts/testSite.js"></script> -->
+    <script src="../scripts/snake-scripts/main.js"></script>
 </body>
 </html>
