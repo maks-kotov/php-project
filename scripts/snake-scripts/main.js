@@ -75,7 +75,6 @@ function createMouse() {
 createMouse()
 
 let direction = 'right'
-let steps = false
 
 let input = document.createElement('input')
 document.body.appendChild(input)
@@ -136,7 +135,7 @@ function move() {
     if(snakeBody[0].classList.contains('snakeBody')) {
         setTimeout(() => {
             alert(`Игра окончена, кол-во очков: ${score}`)
-        }, 200);
+        }, 1000);
         clearInterval(interval)
         snakeBody[0].style.background = 'url(../images/snake-images/кот-орёт.jpg) center no-repeat'
         snakeBody[0].style.backgroundSize = 'cover'
@@ -146,28 +145,21 @@ function move() {
     for(let i = 0; i < snakeBody.length; i++) {
         snakeBody[i].classList.add('snakeBody')
     }
-    steps = true
 } 
 let interval = setInterval(move, 300)
 
 window.addEventListener('keydown', function(event) {
-    if(steps === true) {
         if(event.keyCode == 37 && direction !== 'right') {
             direction = 'left'
-            steps = false
         }
         else if(event.keyCode == 38 && direction !== 'down') {
             direction = 'up'
-            steps = false
         }
         else if(event.keyCode == 39 && direction !== 'left') {
             direction = 'right'
-            steps = false
         }
         else if(event.keyCode == 40 && direction !== 'up') {
             direction = 'down'
-            steps = false
         }
-    }
 })
 //snake enddddddddddddddddddddddddddddddd
