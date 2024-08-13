@@ -1,19 +1,12 @@
-// const buttonPlay = document.querySelector('#buttonPlay')
 // кнопка играть
-// buttonPlay.addEventListener('click', function(event) {
-//     const footer = document.querySelector('#footer')
-//     const logoBlock = document.querySelector('#logo_block')
-//     const menuList = document.querySelector('#menuList')
-//     event.preventDefault()
-//     logoBlock.style.zIndex = '-1';
-//     for (const element of menuList.children) {
-//         if(element.textContent !== 'Выйти') {
-//             element.style.zIndex = '-1'
-//         }        
-//     }
-//     buttonPlay.classList.add('hide')
-//     footer.classList.add('hide')
-// })
+    const logoBlock = document.querySelector('#logo_block')
+    const menuList = document.querySelector('#menuList')
+    logoBlock.style.zIndex = '-1';
+    for (const element of menuList.children) {
+        if(element.textContent !== 'Выйти') {
+            element.style.zIndex = '-1'
+        }        
+    }
 // кнопка играть конец
 // snake
 let field = document.createElement('div')
@@ -79,11 +72,11 @@ let direction = 'right'
 let input = document.createElement('input')
 document.body.appendChild(input)
 input.style.cssText = `
-    margin: auto;
-    margin-top: 40px;
     font-size: 30px;
-    display: block;
-`
+    max-width: 250px;
+    margin: 0 auto;
+    margin-top: 30px;
+    `
 let score = 0
 input.value = `Ваши очки: ${score}`
 function move() {
@@ -134,7 +127,7 @@ function move() {
 
     if(snakeBody[0].classList.contains('snakeBody')) {
         setTimeout(() => {
-            alert(`Игра окончена, кол-во очков: ${score}`)
+            alert(`Игра окончена.\nНажмите ctrl + r, чтобы перезапустить игру`)
         }, 1000);
         clearInterval(interval)
         snakeBody[0].style.background = 'url(../images/snake-images/кот-орёт.jpg) center no-repeat'

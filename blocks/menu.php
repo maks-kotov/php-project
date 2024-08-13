@@ -13,6 +13,6 @@
         <a href="test.php" class="list__item purple-theme"><li>тест</li></a>    
         <a href="snake.php" class="list__item purple-theme"><li >змейка</li></a>
         <a href="#" class="list__item purple-theme"><li >динозаврик</li></a>
-        <a href="#" id="exit" class="list__item purple-theme"><li >Выйти</li></a>
+        <a href="test.php" id="exit" class="list__item purple-theme"><li >Выйти</li></a>
     </ul>
 </nav>
