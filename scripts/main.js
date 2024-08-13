@@ -25,13 +25,13 @@ changeThemeLink.addEventListener('click', function(event) {
     }
     
     if(String(currentColor)[String(currentColor).length - 1] === '0') {
-        changeTheme(menuItems, buttons, footerLinks, 'purple-theme', 'blue-theme', '#16246d')
+        changeTheme(menuItems, buttons, footerLinks, 'black-theme', 'blue-theme', '#16246d')
     }
     else if(String(currentColor)[String(currentColor).length - 1] === '1') {
-        changeTheme(menuItems, buttons, footerLinks, 'blue-theme', 'black-theme', '#000')
+        changeTheme(menuItems, buttons, footerLinks, 'blue-theme', 'purple-theme', 'rebeccapurple')
     }
     else if(String(currentColor)[String(currentColor).length - 1] === '2') {
-        changeTheme(menuItems, buttons, footerLinks, 'black-theme', 'purple-theme', 'rebeccapurple')
+        changeTheme(menuItems, buttons, footerLinks, 'purple-theme', 'black-theme', '#000')
         currentColor += 7
     }
     currentColor++;
@@ -122,15 +122,15 @@ aboutMe.addEventListener('click', function(event) {
 })
 // об авторе конец скрипта
 // наведение на logo
-const logo_block = document.querySelector('#logo_block')
-const gamepadIcon = document.querySelector('#gamepadIcon')
-logo_block.addEventListener('mouseover', function() {
-    gamepadIcon.classList.add('rotation')
-});
-logo_block.addEventListener('mouseout', function() {
-        gamepadIcon.classList.remove('rotation')
-});
+// const logo_block = document.querySelector('#logo_block')
+// const gamepadIcon = document.querySelector('#gamepadIcon')
+// logo_block.addEventListener('mouseover', function() {
+//     gamepadIcon.classList.add('rotation')
+// });
+// logo_block.addEventListener('mouseout', function() {
+//         gamepadIcon.classList.remove('rotation')
+// });
 // наведение на logo конец
-logo_block.classList.add('hide')
-const menuList = document.querySelector('#menuList')
-menuList.style.flexDirection = 'column'
+// logo_block.classList.add('hide')
+// const menuList = document.querySelector('#menuList')
+// menuList.style.flexDirection = 'column'

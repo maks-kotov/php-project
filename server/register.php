@@ -7,7 +7,7 @@ $repeatPassword = $_POST['repeatPassword'];
 $email = $_POST['email'];
 $message = '<span style="color: green">Регистрация успешно завершена.</span><p>Переход на страницу аутентификации...</p>';
 function redirect() {
-    header('Refresh:2; url=../pages/modal.html');
+    header('Refresh:2; url=../pages/index.php');
     exit;
 }
 

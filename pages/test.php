@@ -34,9 +34,9 @@
                 
     
                 <div class="test__buttons">
-                    <a id="button1" href="#" class="button test__button hvr-shutter-in-vertical purple-theme">phonk</a>
-                    <a id="button2" href="#" class="button test__button hvr-shutter-in-vertical purple-theme">detroit</a>
-                    <a id="button3" href="#" class="button test__button hvr-shutter-in-vertical purple-theme">trap</a>
+                    <a id="button1" href="#" class="button test__button hvr-shutter-in-vertical black-theme">phonk</a>
+                    <a id="button2" href="#" class="button test__button hvr-shutter-in-vertical black-theme">detroit</a>
+                    <a id="button3" href="#" class="button test__button hvr-shutter-in-vertical black-theme">trap</a>
                 </div>
             </div>
 
@@ -47,15 +47,6 @@
                 <img src="../images/mason.jpg" alt="author" width="240px" height="135px">
             </div>
         </div>
-
-        <?php
-                require_once('../blocks/aboutMe.php')
-        ?>
-    
-        <?php
-            // require_once('../blocks/footer.php')
-        ?>
-
     </div>
 
 

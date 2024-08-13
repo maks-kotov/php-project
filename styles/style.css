@@ -16,7 +16,7 @@ input:focus,textarea:focus{
 }
 .active {
     text-decoration: underline !important;
-    text-decoration-color: rebeccapurple !important;
+    text-decoration-color: #000 !important;
     text-decoration-thickness: 4px !important;
     text-underline-offset: 7px !important;
 }
@@ -24,7 +24,7 @@ input:focus,textarea:focus{
     display: none !important;
 }
 .container {
-    opacity: 0;
+    /* opacity: 0; */
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -142,10 +142,10 @@ input:focus,textarea:focus{
      font-size: 20px; 
      font-weight: 700;
      color: rebeccapurple;
-    cursor: pointer;
+     cursor: pointer;
 }
 .hvr-shutter-in-vertical { /*hover.cssssssssssssssssssssssssssssssssssssssssssssssssssssssss */
-    background-color: rebeccapurple;
+    background-color: #000;
     border-radius: 100px; 
 }
 
@@ -315,7 +315,7 @@ input:focus,textarea:focus{
 }
 .menu__list {
     display: flex;
-    flex-flow: row nowrap;
+    flex-flow: column wrap;
     width: 65%;
 }   
 .list__item {   
@@ -375,7 +375,7 @@ input:focus,textarea:focus{
 }
 .footer-link {
     text-decoration: none;
-    color: rebeccapurple;
+    color: #000;
     cursor: pointer;
 }
 .icon-forward {

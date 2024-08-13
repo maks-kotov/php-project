@@ -104,6 +104,7 @@
                                 button  
                                 modal-bodyButton
                                 hvr-shutter-in-vertical
+                                black-theme
                                 "
                                 type="submit"
                                 id="loginBtn"
