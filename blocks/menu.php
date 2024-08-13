@@ -1,6 +1,6 @@
 <nav class="menu" id="menu">
     <div class="menu__logo" id="logo_block">
-        <a href="#" class="logo__link">
+        <a href="main.php" class="logo__link">
             <img id="gamepadIcon" src="../icons/gamepad-svgrepo-com.svg" alt="gamepad" class="icon-gamepad">
             <div class="menu__logo-block">
                 <span class="menu__logo-text">сайт максона</span>

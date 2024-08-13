@@ -1,12 +1,8 @@
-    const logoBlock = document.querySelector('#logo_block')
-    const menuList = document.querySelector('#menuList')
-    logoBlock.style.zIndex = '-1';
-    for (const element of menuList.children) {
-        if(element.textContent !== 'Выйти') {
-            element.style.zIndex = '-1'
-        }        
-    }
-
+const menuList = document.querySelector('#menuList')
+menuList.classList.add('hide')
+logo_block.style.flexGrow = '0'
+logo_block.style.padding = '30px 0'
+document.body.style.overflow = 'auto'
     // snake
 let field = document.createElement('div')
 document.body.appendChild(field)
@@ -69,12 +65,14 @@ createMouse()
 let direction = 'right'
 
 let input = document.createElement('input')
-document.body.appendChild(input)
+document.querySelector('#menu').insertAdjacentElement('afterend', input)
 input.style.cssText = `
-    font-size: 30px;
+    font-size: 20px;
     max-width: 250px;
     margin: 0 auto;
-    margin-top: 30px;
+    position: absolute;
+    top: 0;
+    left: 0;
     `
 let score = 0
 input.value = `Ваши очки: ${score}`

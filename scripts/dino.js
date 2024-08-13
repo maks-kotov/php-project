@@ -1,11 +1,7 @@
-const logoBlock = document.querySelector('#logo_block')
-    const menuList = document.querySelector('#menuList')
-    logoBlock.style.zIndex = '-1';
-    for (const element of menuList.children) {
-        if(element.textContent !== 'Выйти') {
-            element.style.zIndex = '-1'
-        }        
-    }
+const menuList = document.querySelector('#menuList')
+menuList.classList.add('hide')
+logo_block.style.flexGrow = '0'
+logo_block.style.padding = '30px 0'
     
 const dino = document.querySelector('#dino')
 const cactus = document.querySelector('#cactus')
