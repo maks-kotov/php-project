@@ -18,6 +18,6 @@
     ?>
     <script src="https://kit.fontawesome.com/49f929a7dc.js" crossorigin="anonymous"></script>
     <!-- <script src="../scripts/testSite.js"></script> -->
-    <script src="../scripts/snake-scripts/main.js"></script>
+    <script src="../scripts/snake.js"></script>
 </body>
 </html>

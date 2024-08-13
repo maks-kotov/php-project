@@ -1,4 +1,3 @@
-// кнопка играть
     const logoBlock = document.querySelector('#logo_block')
     const menuList = document.querySelector('#menuList')
     logoBlock.style.zIndex = '-1';
@@ -7,8 +6,8 @@
             element.style.zIndex = '-1'
         }        
     }
-// кнопка играть конец
-// snake
+
+    // snake
 let field = document.createElement('div')
 document.body.appendChild(field)
 field.classList.add('field')
