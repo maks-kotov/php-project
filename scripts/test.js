@@ -21,12 +21,12 @@ const author = document.querySelector('#author')
 
 // setTimeout(() => {
     // hello.style.opacity = '0'
-        // document.querySelector('#container').classList.remove('hide')
+        document.querySelector('#container').classList.remove('hide')
 // }, 5500);
 
 // setTimeout(() => {
     // hello.style.display = 'none'
-        // document.querySelector('#container').classList.add('show')
+        document.querySelector('#container').classList.add('show')
     // document.querySelector('.test__question').style.marginTop = '0'
 // }, 7500); 
 
