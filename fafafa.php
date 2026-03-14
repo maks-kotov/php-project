@@ -6,8 +6,8 @@
     <meta name="viewport"
         content="width=device-width, initial-scale=1.0">
     <title>myProject</title>
-    <link rel="stylesheet" href="../styles/hover.css">
-    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="./styles/hover.css">
+    <link rel="stylesheet" href="./styles/style.css">
 </head>
 
 <body>
@@ -19,7 +19,7 @@
             <div class="modal-window" id="modalWindow">
 
                 <div class="modal-header">
-                
+
                     <div class="modal-headerBlock">
                             <a href="#"
                                 class="modal-headerLink active"
@@ -27,9 +27,9 @@
                                 IN
                             </a>
                     </div>
-                
+
                     <div class="modal-headerBlock">
-                        <a href="#" 
+                        <a href="#"
                             class="modal-headerLink"
                             id="signUpLink">SIGN
                             UP
@@ -43,7 +43,7 @@
 
                         <div class="modal-Block">
 
-                            <input 
+                            <input
                                 type="text"
                                 class="modal-bodyInput"
                                 placeholder="Username"
@@ -52,10 +52,10 @@
                             >
                         </div>
 
-                        
+
                         <div class="modal-Block">
 
-                            <input 
+                            <input
                                 type="password"
                                 class="modal-bodyInput"
                                 placeholder="Password"
@@ -66,7 +66,7 @@
                         <!-- эти пидоры видны только при sign up -->
                         <div class="modal-Block hide additionalInput">
 
-                            <input 
+                            <input
                                 type="password"
                                 class="modal-bodyInput"
                                 placeholder="repeat password"
@@ -77,7 +77,7 @@
 
                         <div class="modal-Block hide additionalInput">
 
-                            <input 
+                            <input
                                 type="email"
                                 class="modal-bodyInput"
                                 placeholder="email"
@@ -86,8 +86,8 @@
                             >
                         </div>
                         <!-- эти пидоры видны только при sign up end-->
-                        
-                            <div 
+
+                            <div
                             class="modal-bodyCheckboxBlock" id="keepMe">
                                 <input type="checkbox"
                                     class="modal-bodyCheckbox">
@@ -95,13 +95,13 @@
                                     class="modal-bodyCheckboxText">Keep
                                     me logged in</span>
                             </div>
-                        
+
 
 
                         <div class="modal-bodyButtonBlock">
                             <button
                                 class="
-                                button  
+                                button
                                 modal-bodyButton
                                 hvr-shutter-in-vertical
                                 black-theme
@@ -126,15 +126,15 @@
     </div>
 
 
-    
-
-
-    
 
 
 
 
-    <script src="../scripts/modal.js"></script>
+
+
+
+
+    <script src="./scripts/modal.js"></script>
 </body>
 
 </html>
